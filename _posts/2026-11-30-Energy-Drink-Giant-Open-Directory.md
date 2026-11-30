@@ -126,4 +126,3 @@ I stopped testing the moment I had my proof. No data exfiltrated, nothing stored
 
 Stay curious, but stay ethical. And if you ever see a directory listing on a production server, you know what to do 😉
 
-— Someone who really should not have been able to download a whole company's SAP landscape with a browser
