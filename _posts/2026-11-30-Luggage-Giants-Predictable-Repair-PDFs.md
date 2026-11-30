@@ -9,8 +9,6 @@ image: /assets/luggage-suitcase-hero.jpg
 
 # Luggage Giant's Predictable Repair PDFs
 
-![Premium suitcase in a dark airport terminal](https://raw.githubusercontent.com/thepiyushkumarshukla/thepiyushkumarshukla.github.io/refs/heads/main/assets/luggage-suitcase-hero.jpg)
-
 What's up everyone. So this one starts with a broken suitcase.
 
 I was testing the repair flow of a global luggage brand — the world's largest travel luggage company. You submit a repair request online: your name, your email, your home address, and what's wrong with the bag. The site then gives you a PDF receipt of your repair form. Normal stuff. You click "print request PDF", a PDF downloads, you close the tab.
@@ -109,4 +107,7 @@ Any one of these kills the bug. All three together, and this class of bug is dea
 - **A filename is part of your security design.** It looks boring, it's not boring. The moment a filename contains a date and a counter, it's a map.
 - And the oldest lesson in this field: test your own features like an attacker would. I found this one by reading a filename and adding 1.
 
-Stay curious, but stay ethical. And if you ever see a predictable filename on a file that holds someone's personal data, you know what to do 😉
+> "A chain is only as strong as its weakest link."
+> — Thomas Reid
+
+A whole repair platform, cloud storage, a triage team — and one filename that counted upward was the weak link that broke all of it.
