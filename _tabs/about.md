@@ -93,7 +93,7 @@ These are the companies that publicly credited my work. Every link opens the pro
     <div>
       <strong>US Department of Commerce</strong>
       <p>Broken access control on a government data-sharing platform — any user could be added to or removed from any group, with no permission check at all.</p>
-      <p><a href="/posts/IDOR-Group-Subscription-Forcing-Any-User-Into-Any-Group/">My write-up ↗</a></p>
+      <p><a href="https://bugcrowd.com/engagements/usdoc-vdp/hall_of_fames" target="_blank" rel="noopener">Hall of Fame ↗</a> · <a href="/posts/IDOR-Group-Subscription-Forcing-Any-User-Into-Any-Group/">My write-up ↗</a></p>
     </div>
   </div>
 
