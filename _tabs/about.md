@@ -75,7 +75,7 @@ These are the companies that publicly credited my work. Every link opens the pro
     <div>
       <strong>Eurofins Scientific</strong>
       <p>Reported vulnerabilities under the Eurofins VDP — a global leader in bio-analytical testing.</p>
-      <p><a href="https://bugcrowd.com/engagements/eurofins-vdp-pro/hall_of_fames" target="_blank" rel="noopener">Hall of Fame ↗</a></p>
+      <p><a href="https://bugcrowd.com/engagements/eurofins-vdp-pro/hall_of_fames" target="_blank" rel="noopener">Hall of Fame ↗</a> · <a href="/posts/Genomics-Giants-Favourite-List-IDOR/">My write-up ↗</a></p>
     </div>
   </div>
 
@@ -84,7 +84,7 @@ These are the companies that publicly credited my work. Every link opens the pro
     <div>
       <strong>US Department of Agriculture</strong>
       <p>Critical vulnerability found in US government assets through their VDP.</p>
-      <p><a href="https://bugcrowd.com/engagements/usda-vdp/hall_of_fames" target="_blank" rel="noopener">Hall of Fame ↗</a></p>
+      <p><a href="https://bugcrowd.com/engagements/usda-vdp/hall_of_fames" target="_blank" rel="noopener">Hall of Fame ↗</a> · <a href="/posts/US-Governments-Exposed-Production-Secrets/">My write-up ↗</a></p>
     </div>
   </div>
 
