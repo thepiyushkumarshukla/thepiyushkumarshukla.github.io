@@ -25,7 +25,7 @@ This server had left the diary on the front porch. Anyone could walk up and read
 
 One request. No login, no cookie, no token, nothing.
 
-```http
+```bash
 curl -i https://<host>/.env
 ```
 

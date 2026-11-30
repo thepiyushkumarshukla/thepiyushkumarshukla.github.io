@@ -48,7 +48,7 @@ Think of it like a safe. The safe itself is solid steel, the lock is expensive, 
 A token in a JSON response is a claim, not proof. So I proved it, step by step, using only read-only requests:
 
 ```http
-GET /ea-admin/api/me
+GET /ea-admin/api/me HTTP/1.1
 Authorization: Bearer <token>
 
 {"ok":true,"siteShortName":"<redacted>"}
@@ -57,7 +57,7 @@ Authorization: Bearer <token>
 Live admin session, confirmed. Then:
 
 ```http
-GET /ea-admin/api/dashboard-data
+GET /ea-admin/api/dashboard-data HTTP/1.1
 Authorization: Bearer <token>
 ```
 
