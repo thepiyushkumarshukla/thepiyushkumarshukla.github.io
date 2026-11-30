@@ -1,15 +1,17 @@
 ---
 layout: post
-title: "How I Forced Any User Into Any Group With Just One Changed Number"
+title: "US Government IDOR: Group Takeover"
 date: 2026-11-30 08:00 +0530
 categories: [Real-Life-Findings]
 tags: [Real-Life-Findings]
-image: /assets/idor-groups-chess.jpg
+image: /assets/us-government-capitol.jpg
 ---
 
-# Here's How One Number in a Request Body Let Me Move Any User In and Out of Any Group
+# US Government IDOR: Group Takeover
 
-What's up everyone. So I was testing the groups feature on a government data-sharing platform — the kind of place where people join groups to share data, get notifications, and work together. Nothing too crazy. I had two test accounts of my own, an attacker account and a victim account, and I was just clicking around the group join flow with Burp on.
+![US Government Great Seal](https://raw.githubusercontent.com/thepiyushkumarshukla/thepiyushkumarshukla.github.io/refs/heads/main/assets/us-government-seal.png)
+
+What's up everyone. So I was testing the groups feature on a US government data-sharing platform — the kind of place where people join groups to share data, get notifications, and work together. Nothing too crazy. I had two test accounts of my own, an attacker account and a victim account, and I was just clicking around the group join flow with Burp on.
 
 Let me walk you through it.
 
@@ -76,7 +78,7 @@ And the server said:
 HTTP/2 200 OK
 Content-Type: application/json; charset=utf-8
 
-{"data":[{"id":2097,"userId":23895,"role":3, ...}]}
+{"data":[{"id":2097,"userId":23895,"role":3}]}
 ```
 
 **BOOM.** 200 OK. My victim account was now a member of group `2097`.
@@ -176,4 +178,4 @@ I stopped testing right after I confirmed the add, the remove, and the user ID c
 
 Stay curious, but stay ethical. And if you ever see a `userId` sitting in a request body, you know what to do 😉
 
-— Someone who really should not have been able to move other people around like chess pieces
+— Someone who really should not have been able to move other people around like that
