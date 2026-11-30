@@ -1,0 +1,17 @@
+---
+---
+
+/* prettier-ignore */
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+/* append your custom style below */
+
+/* Post images: soft corners + a faint edge, so screenshots sit cleanly on dark. */
+.content img {
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
