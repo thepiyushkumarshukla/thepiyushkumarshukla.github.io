@@ -90,6 +90,16 @@ html[data-mode='dark'] {
 
 #sidebar #avatar img {
   box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.25), 0 0 24px rgba(139, 92, 246, 0.35);
+  animation: avatarGlow 6s ease-in-out infinite alternate;
+}
+
+@keyframes avatarGlow {
+  from {
+    box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.25), 0 0 18px rgba(139, 92, 246, 0.28);
+  }
+  to {
+    box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.4), 0 0 34px rgba(139, 92, 246, 0.55);
+  }
 }
 
 /* --- Sidebar nav: violet active state --- */
@@ -128,9 +138,21 @@ html[data-mode='dark'] {
 
 .hero-title .grad {
   background: linear-gradient(90deg, #a78bfa, #7c3aed 45%, #e879f9);
+  background-size: 200% 100%;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+  animation: gradShimmer 9s ease-in-out infinite alternate;
+}
+
+/* --- Living background: slow gradient shimmer + drifting glow --- */
+@keyframes gradShimmer {
+  from {
+    background-position: 0% 50%;
+  }
+  to {
+    background-position: 100% 50%;
+  }
 }
 
 .hero-sub {
@@ -282,6 +304,12 @@ html[data-mode='dark'] {
   .hero-btn {
     transition: none;
   }
+
+  body,
+  .hero-title .grad,
+  #sidebar #avatar img {
+    animation: none;
+  }
 }
 
 /* --- Selection + scrollbar --- */
@@ -317,6 +345,20 @@ body {
     radial-gradient(rgba(167, 139, 250, 0.05) 1px, transparent 1px);
   background-size: auto, auto, auto, 30px 30px;
   background-attachment: fixed;
+  /* Slow drift: glows wander a few percent, dot grid slides one tile per cycle */
+  animation: ambientDrift 120s ease-in-out infinite;
+}
+
+@keyframes ambientDrift {
+  0% {
+    background-position: 0% 0%, 0% 0%, 0% 0%, 0 0;
+  }
+  50% {
+    background-position: 5% 4%, -5% 3%, 3% -4%, 0 15px;
+  }
+  100% {
+    background-position: -4% 5%, 4% -3%, -3% 4%, 0 30px;
+  }
 }
 
 /* --- About page: cards, hall of fame, CVEs --- */
