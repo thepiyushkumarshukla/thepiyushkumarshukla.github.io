@@ -26,10 +26,10 @@ POST /ea-admin/api/login HTTP/1.1
 Host: <host>
 Content-Type: application/json
 
-{"password":"islandadmin"}
+{"password":"[companyname]admin"}
 ```
 
-That is it. No username, no second factor, no CAPTCHA. The password is `islandadmin` — the default the CMS ships with, never changed.
+That is it. No username, no second factor, no CAPTCHA. The password was `[companyname]admin` — the company name plus "admin", the default the CMS ships with, never changed.
 
 The server answered:
 
@@ -51,7 +51,7 @@ A token in a JSON response is a claim, not proof. So I proved it, step by step, 
 GET /ea-admin/api/me
 Authorization: Bearer <token>
 
-{"ok":true,"siteShortName":"islanddev"}
+{"ok":true,"siteShortName":"<redacted>"}
 ```
 
 Live admin session, confirmed. Then:
@@ -106,7 +106,7 @@ And I want to be careful with my words here, exactly as I was in the report: I a
 
 ## The Takeaway
 
-- **A default credential is not a password — it is a public fact.** `islandadmin` was written in the product's own documentation. Anyone who read the manual owned the admin panel.
+- **A default credential is not a password — it is a public fact.** `[companyname]admin` was written in the product's own documentation. Anyone who read the manual owned the admin panel.
 - **A login with no username field is a smell.** If the only thing between the internet and your admin panel is one shared word, that word is doing the job of a username, a password, and a second factor — and failing at all three.
 - **Prove capability, don't exercise it.** A 200-with-token versus 401-without is full proof of a publish capability. You never need to actually publish anything to prove it.
 - **No rate limiting turns a bad password into a free brute-force target.** Even a strong password falls eventually when the server lets you guess forever.
