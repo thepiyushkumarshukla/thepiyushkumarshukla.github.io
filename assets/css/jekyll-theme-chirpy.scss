@@ -1,17 +1,308 @@
 ---
 ---
 
-/* prettier-ignore */
-@use 'main
-{%- if jekyll.environment == 'production' -%}
-  .bundle
+/* The default file path for the theme's SCSS */
+{%- if jekyll.environment == 'production' and site.compress_html -%}
+  @use 'main.bundle';
+{%- else -%}
+  @use 'main';
 {%- endif -%}
-';
 
-/* append your custom style below */
-
-/* Post images: soft corners + a faint edge, so screenshots sit cleanly on dark. */
 .content img {
   border-radius: 10px;
   border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* ============================================================
+   CUSTOM THEME — "Violet Night"
+   Violet + black. Overrides Chirpy's dark-mode variables and
+   adds the site's glow / motion styling. This block comes after
+   the theme import on purpose, so it wins at equal specificity.
+   ============================================================ */
+
+/* --- Palette overrides (dark mode) --- */
+html[data-mode='dark'] {
+  --main-bg: #0a0813;
+  --mask-bg: #171226;
+  --main-border-color: #2a2140;
+  --text-color: #d9d6e8;
+  --text-muted-color: #9a94b3;
+  --text-muted-highlight-color: #cfcbe4;
+  --heading-color: #f5f3ff;
+  --label-color: #b3add0;
+  --blockquote-border-color: #7c3aed;
+  --blockquote-text-color: #9a94b3;
+  --link-color: #a78bfa;
+  --link-underline-color: #6d28d9;
+  --button-bg: #151027;
+  --btn-border-color: #2e2350;
+  --btn-backtotop-color: #c4b5fd;
+  --btn-backtotop-border-color: #2e2350;
+  --card-header-bg: #151027;
+  --card-bg: #110d1f;
+  --card-hovor-bg: #1a1430;
+  --card-shadow: rgb(0, 0, 0, 0.6) 0 10px 28px 0, rgb(139, 92, 246, 0.14) 0 0 0 1px;
+  --sidebar-bg: #0d0a18;
+  --sidebar-border-color: #221a38;
+  --sidebar-muted-color: #8f89a8;
+  --sidebar-active-color: #ede9fe;
+  --sidebar-hover-bg: #1b1430;
+  --sidebar-btn-bg: #171226;
+  --sidebar-btn-color: #a78bfa;
+  --avatar-border-color: rgb(167, 139, 250, 0.85);
+  --site-title-color: #ede9fe;
+  --site-subtitle-color: #a78bfa;
+  --topbar-bg: rgb(10, 8, 19, 0.72);
+  --topbar-text-color: #d9d6e8;
+  --search-border-color: #2e2350;
+  --search-icon-color: #7c6bb0;
+  --input-focus-border-color: #8b5cf6;
+  --post-list-text-color: #d9d6e8;
+  --btn-patinator-text-color: #d9d6e8;
+  --btn-paginator-hover-color: #1b1430;
+  --toc-highlight: #a78bfa;
+  --toc-popup-border-color: #2e2350;
+  --tag-hover: #241b40;
+  --tag-border: #3b2d68;
+  --tag-shadow: #0a0813;
+  --dash-color: #3b2d68;
+  --search-tag-bg: #171226;
+  --categories-border: rgb(124, 58, 237, 0.35);
+  --categories-hover-bg: #1b1430;
+  --btn-share-color: #8f89a8;
+  --btn-share-hover-color: #c4b5fd;
+  --footnote-target-bg: #2e1065;
+}
+
+/* --- Gradient site title + glowing avatar --- */
+#sidebar .site-title {
+  background: linear-gradient(90deg, #ede9fe 10%, #a78bfa 55%, #c084fc 90%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+#sidebar .site-subtitle {
+  color: #a78bfa;
+}
+
+#sidebar #avatar img {
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.25), 0 0 24px rgba(139, 92, 246, 0.35);
+}
+
+/* --- Sidebar nav: violet active state --- */
+#sidebar .nav-link:hover {
+  color: #ede9fe;
+}
+
+#sidebar ul li.nav-item.active .nav-link {
+  color: #c4b5fd;
+}
+
+/* --- Hero (homepage) --- */
+.hero {
+  padding: 2.2rem 0 1.6rem;
+  border-bottom: 1px solid #221a38;
+  margin-bottom: 1.8rem;
+}
+
+.hero-eyebrow {
+  color: #a78bfa;
+  letter-spacing: 0.22em;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 0.7rem;
+}
+
+.hero-title {
+  font-size: clamp(2rem, 5.4vw, 3.4rem);
+  line-height: 1.05;
+  font-weight: 800;
+  color: #f5f3ff;
+  margin: 0 0 0.9rem;
+  letter-spacing: -0.02em;
+}
+
+.hero-title .grad {
+  background: linear-gradient(90deg, #a78bfa, #7c3aed 45%, #e879f9);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero-sub {
+  color: #b3add0;
+  font-size: 1.06rem;
+  max-width: 34rem;
+  margin-bottom: 1.3rem;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.2rem;
+}
+
+.hero-btn {
+  display: inline-block;
+  padding: 0.6rem 1.15rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.hero-btn-primary {
+  background: linear-gradient(90deg, #7c3aed, #a855f7);
+  color: #fff !important;
+  box-shadow: 0 8px 24px rgba(124, 58, 237, 0.45);
+}
+
+.hero-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(124, 58, 237, 0.6);
+  color: #fff;
+}
+
+.hero-btn-ghost {
+  border: 1px solid #3b2d68;
+  color: #c4b5fd !important;
+  background: rgba(139, 92, 246, 0.08);
+}
+
+.hero-btn-ghost:hover {
+  background: rgba(139, 92, 246, 0.18);
+  transform: translateY(-2px);
+  color: #ede9fe;
+}
+
+.hero-stats {
+  color: #9a94b3;
+  font-size: 0.92rem;
+  margin: 0;
+}
+
+.hero-stats strong {
+  color: #e9d5ff;
+}
+
+.hero-dot {
+  margin: 0 0.55rem;
+  color: #6d28d9;
+}
+
+/* --- Post cards: lift + violet glow on hover --- */
+#post-list .card-wrapper {
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+  border: 1px solid transparent;
+}
+
+#post-list .card-wrapper:hover {
+  transform: translateY(-3px);
+  border-color: rgba(139, 92, 246, 0.45);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(139, 92, 246, 0.25), 0 0 28px rgba(139, 92, 246, 0.18);
+}
+
+#post-list .card-wrapper:hover .card-title {
+  color: #c4b5fd;
+}
+
+/* --- Motion: soft fade-up on load --- */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-eyebrow,
+.hero-title,
+.hero-sub,
+.hero-actions,
+.hero-stats {
+  animation: fadeUp 0.6s ease both;
+}
+
+.hero-title {
+  animation-delay: 0.06s;
+}
+
+.hero-sub {
+  animation-delay: 0.12s;
+}
+
+.hero-actions {
+  animation-delay: 0.18s;
+}
+
+.hero-stats {
+  animation-delay: 0.24s;
+}
+
+#post-list .card-wrapper {
+  animation: fadeUp 0.55s ease both;
+}
+
+#post-list .card-wrapper:nth-child(2) {
+  animation-delay: 0.06s;
+}
+
+#post-list .card-wrapper:nth-child(3) {
+  animation-delay: 0.12s;
+}
+
+#post-list .card-wrapper:nth-child(4) {
+  animation-delay: 0.18s;
+}
+
+#post-list .card-wrapper:nth-child(5) {
+  animation-delay: 0.24s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-eyebrow,
+  .hero-title,
+  .hero-sub,
+  .hero-actions,
+  .hero-stats,
+  #post-list .card-wrapper {
+    animation: none;
+  }
+
+  #post-list .card-wrapper,
+  .hero-btn {
+    transition: none;
+  }
+}
+
+/* --- Selection + scrollbar --- */
+::selection {
+  background: #7c3aed;
+  color: #fff;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0813;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2e2350;
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7c3aed;
 }
