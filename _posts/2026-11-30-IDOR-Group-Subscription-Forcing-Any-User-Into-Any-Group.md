@@ -178,4 +178,3 @@ I stopped testing right after I confirmed the add, the remove, and the user ID c
 
 Stay curious, but stay ethical. And if you ever see a `userId` sitting in a request body, you know what to do 😉
 
-— Someone who really should not have been able to move other people around like that
