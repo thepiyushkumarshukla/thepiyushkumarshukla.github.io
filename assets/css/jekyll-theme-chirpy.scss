@@ -306,3 +306,129 @@ html[data-mode='dark'] {
 ::-webkit-scrollbar-thumb:hover {
   background: #7c3aed;
 }
+
+/* --- Ambient background: violet glow + faint grid --- */
+body {
+  background-color: #0a0813;
+  background-image:
+    radial-gradient(640px 420px at 12% -6%, rgba(124, 58, 237, 0.22), transparent 62%),
+    radial-gradient(520px 380px at 88% 4%, rgba(168, 85, 247, 0.14), transparent 60%),
+    radial-gradient(760px 520px at 50% 112%, rgba(124, 58, 237, 0.12), transparent 62%),
+    radial-gradient(rgba(167, 139, 250, 0.05) 1px, transparent 1px);
+  background-size: auto, auto, auto, 30px 30px;
+  background-attachment: fixed;
+}
+
+/* --- About page: cards, hall of fame, CVEs --- */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin: 1.2rem 0 1.6rem;
+}
+
+@media (min-width: 768px) {
+  .about-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.about-card {
+  background: #110d1f;
+  border: 1px solid #2a2140;
+  border-radius: 14px;
+  padding: 1.1rem 1.2rem;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.about-card:hover {
+  border-color: rgba(139, 92, 246, 0.45);
+  box-shadow: 0 0 24px rgba(139, 92, 246, 0.15);
+}
+
+.about-card-head {
+  display: flex;
+  gap: 0.8rem;
+  align-items: flex-start;
+  margin-bottom: 0.6rem;
+}
+
+.about-card p {
+  margin-bottom: 0.6rem;
+}
+
+.about-card p:last-child {
+  margin-bottom: 0;
+}
+
+.about-muted {
+  color: #9a94b3;
+  font-size: 0.9rem;
+}
+
+.about-logo {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 10px;
+  padding: 5px;
+  flex-shrink: 0;
+}
+
+.hof-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin: 1.2rem 0 1.6rem;
+}
+
+@media (min-width: 768px) {
+  .hof-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.hof-card {
+  display: flex;
+  gap: 0.9rem;
+  align-items: flex-start;
+  background: #110d1f;
+  border: 1px solid #2a2140;
+  border-radius: 14px;
+  padding: 1rem 1.1rem;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.hof-card:hover {
+  border-color: rgba(139, 92, 246, 0.45);
+  box-shadow: 0 0 24px rgba(139, 92, 246, 0.15);
+  transform: translateY(-2px);
+}
+
+.hof-logo {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 10px;
+  padding: 5px;
+  flex-shrink: 0;
+}
+
+.hof-card p {
+  margin: 0.35rem 0;
+}
+
+.hof-card p:last-child {
+  margin-bottom: 0;
+}
+
+.cve-list p {
+  background: #110d1f;
+  border: 1px solid #2a2140;
+  border-left: 3px solid #7c3aed;
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+  margin-bottom: 0.7rem;
+}
