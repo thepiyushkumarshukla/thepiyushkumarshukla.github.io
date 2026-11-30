@@ -15,7 +15,7 @@ Right now I'm a VAPT intern at Shridhar InfoSec Solutions and an active hunter o
 <div class="about-grid">
   <div class="about-card">
     <div class="about-card-head">
-      <img class="about-logo" src="/assets/about/logos/shridharinfosec.png" alt="Shridhar InfoSec Solutions logo">
+      <img class="about-logo" src="/assets/about/logos/logo-shridharinfosec.png" alt="Shridhar InfoSec Solutions logo">
       <div>
         <strong>VAPT Intern</strong><br>
         <span class="about-muted">Shridhar InfoSec Solutions · 3-month internship · Current</span>
@@ -27,7 +27,7 @@ Right now I'm a VAPT intern at Shridhar InfoSec Solutions and an active hunter o
 
   <div class="about-card">
     <div class="about-card-head">
-      <img class="about-logo" src="/assets/about/logos/bugcrowd.png" alt="Bugcrowd logo">
+      <img class="about-logo" src="/assets/about/logos/logo-bugcrowd.png" alt="Bugcrowd logo">
       <div>
         <strong>Bug Bounty Hunter</strong><br>
         <span class="about-muted">Bugcrowd · May 2026 – Present · Remote</span>
@@ -44,7 +44,7 @@ These are the companies that publicly credited my work. Every link opens the pro
 
 <div class="hof-grid">
   <div class="hof-card">
-    <img class="hof-logo" src="/assets/about/logos/mcdonalds.png" alt="McDonald's logo">
+    <img class="hof-logo" src="/assets/about/logos/logo-mcdonalds.png" alt="McDonald's logo">
     <div>
       <strong>McDonald's</strong>
       <p>Critical PII leak in McDonald's India — unauthenticated endpoint returning customer birthday-party bookings: parent names, phone numbers, and children's names and birthdays.</p>
@@ -53,7 +53,7 @@ These are the companies that publicly credited my work. Every link opens the pro
   </div>
 
   <div class="hof-card">
-    <img class="hof-logo" src="/assets/about/logos/samsonite.png" alt="Samsonite logo">
+    <img class="hof-logo" src="/assets/about/logos/logo-samsonite.png" alt="Samsonite logo">
     <div>
       <strong>Samsonite Group</strong>
       <p>Reported vulnerabilities under the Samsonite worldwide VDP — the world's largest travel luggage company.</p>
@@ -62,7 +62,7 @@ These are the companies that publicly credited my work. Every link opens the pro
   </div>
 
   <div class="hof-card">
-    <img class="hof-logo" src="/assets/about/logos/keurigdrpepper.png" alt="Keurig Dr Pepper logo">
+    <img class="hof-logo" src="/assets/about/logos/logo-keurigdrpepper.png" alt="Keurig Dr Pepper logo">
     <div>
       <strong>Keurig Dr Pepper</strong>
       <p>Critical finding in their infrastructure — a public directory listing on a SAP host exposing internal files, bank statements, invoices, and employee data.</p>
@@ -71,7 +71,7 @@ These are the companies that publicly credited my work. Every link opens the pro
   </div>
 
   <div class="hof-card">
-    <img class="hof-logo" src="/assets/about/logos/eurofins.png" alt="Eurofins logo">
+    <img class="hof-logo" src="/assets/about/logos/logo-eurofins.png" alt="Eurofins logo">
     <div>
       <strong>Eurofins Scientific</strong>
       <p>Reported vulnerabilities under the Eurofins VDP — a global leader in bio-analytical testing.</p>
@@ -80,7 +80,7 @@ These are the companies that publicly credited my work. Every link opens the pro
   </div>
 
   <div class="hof-card">
-    <img class="hof-logo" src="/assets/about/logos/usda.png" alt="US Department of Agriculture logo">
+    <img class="hof-logo" src="/assets/about/logos/logo-usda.png" alt="US Department of Agriculture logo">
     <div>
       <strong>US Department of Agriculture</strong>
       <p>Critical vulnerability found in US government assets through their VDP.</p>
@@ -89,16 +89,16 @@ These are the companies that publicly credited my work. Every link opens the pro
   </div>
 
   <div class="hof-card">
-    <img class="hof-logo" src="/assets/about/logos/commerce.png" alt="US Department of Commerce logo">
+    <img class="hof-logo" src="/assets/about/logos/logo-commerce.png" alt="US Department of Commerce logo">
     <div>
       <strong>US Department of Commerce</strong>
       <p>Broken access control on a government data-sharing platform — any user could be added to or removed from any group, with no permission check at all.</p>
-      <p><a href="/posts/US-Government-IDOR-Group-Takeover/">My write-up ↗</a></p>
+      <p><a href="/posts/IDOR-Group-Subscription-Forcing-Any-User-Into-Any-Group/">My write-up ↗</a></p>
     </div>
   </div>
 
   <div class="hof-card">
-    <img class="hof-logo" src="/assets/about/logos/aircanada.png" alt="Air Canada logo">
+    <img class="hof-logo" src="/assets/about/logos/logo-aircanada.png" alt="Air Canada logo">
     <div>
       <strong>Air Canada</strong>
       <p>Found flaws in Air Canada's data protection practices through their VDP.</p>
@@ -107,7 +107,7 @@ These are the companies that publicly credited my work. Every link opens the pro
   </div>
 
   <div class="hof-card">
-    <img class="hof-logo" src="/assets/about/logos/ufc.png" alt="UFC logo">
+    <img class="hof-logo" src="/assets/about/logos/logo-ufc.png" alt="UFC logo">
     <div>
       <strong>UFC</strong>
       <p>Information disclosure bug exposing key employee data — found through enumeration and OSINT correlation.</p>
@@ -116,7 +116,7 @@ These are the companies that publicly credited my work. Every link opens the pro
   </div>
 
   <div class="hof-card">
-    <img class="hof-logo" src="/assets/about/logos/worldline.png" alt="Worldline logo">
+    <img class="hof-logo" src="/assets/about/logos/logo-worldline.png" alt="Worldline logo">
     <div>
       <strong>Worldline</strong>
       <p>Stored / reflected XSS in their payment interface — malicious payloads could be stored and triggered through shared payment invoices.</p>
@@ -148,7 +148,7 @@ All of my CVE work, including proof-of-concepts, lives in my <a href="https://gi
 <div class="about-grid">
   <div class="about-card">
     <div class="about-card-head">
-      <img class="about-logo" src="/assets/about/logos/hackthebox.png" alt="Hack The Box logo">
+      <img class="about-logo" src="/assets/about/logos/logo-hackthebox.png" alt="Hack The Box logo">
       <div>
         <strong>CPTS — Certified Penetration Testing Specialist</strong><br>
         <span class="about-muted">Hack The Box Academy · October 2025</span>
