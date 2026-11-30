@@ -192,7 +192,6 @@ Outside of security I like psychology, criminology, travelling, spiritual readin
 ## Get in touch
 
 - Email: [piyushbusiness29@gmail.com](mailto:piyushbusiness29@gmail.com)
-- Phone: [+91 96649 34088](tel:+919664934088)
 - LinkedIn: [linkedin.com/in/piyush-kumar-shukla-8b97b2359](https://www.linkedin.com/in/piyush-kumar-shukla-8b97b2359/){:target="_blank" rel="noopener"}
 - GitHub: [github.com/thepiyushkumarshukla](https://github.com/thepiyushkumarshukla){:target="_blank" rel="noopener"}
 - Bugcrowd: [bugcrowd.com/h/thepiyushkumarshukla](https://bugcrowd.com/h/thepiyushkumarshukla){:target="_blank" rel="noopener"}
