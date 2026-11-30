@@ -8,7 +8,7 @@ Hello there, I am Piyush from Jamnagar, Gujarat, INDIA. A cybersecurity student 
 
 ## Background
 
-I am from a lower-middle class, typical Indian family. An ambivert and straightforward. I like to explore and learn cybersecurity on a daily basis and sometimes write blogs. Currently enrolled in BCA (Bachelor of Computer Applications, 1st Year).
+I am from a lower-middle class, typical Indian family. An ambivert and straightforward. I like to explore and learn cybersecurity on a daily basis and sometimes write blogs. Currently enrolled in BCA (Bachelor of Computer Applications, 2nd Year) — and a CPTS-certified bug bounty hunter.
 
 Except cybersecurity, I like **psychology**, **criminology**, **travelling**, **spiritual readings** and **PC Games**.
 
