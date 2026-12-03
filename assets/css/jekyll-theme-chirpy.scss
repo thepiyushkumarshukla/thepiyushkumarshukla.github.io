@@ -538,3 +538,43 @@ body {
     transition: none;
   }
 }
+
+/* --- Layout balance: narrower right panel + full width when sidebar hidden --- */
+
+/* Right panel: fixed 240px instead of 25% of the container (xl and up).
+   The article and the footer take whatever is left. */
+@media all and (min-width: 1200px) {
+  #panel-wrapper {
+    flex: 0 0 240px;
+    max-width: 240px;
+  }
+
+  #main-wrapper > .container > .row > main {
+    flex: 1 1 0;
+    max-width: none;
+    min-width: 0;
+  }
+
+  /* footer/tail row has no panel beside it, so match the article width */
+  #main-wrapper > .container > .row > #tail-wrapper {
+    flex: 0 0 calc(100% - 240px);
+    max-width: calc(100% - 240px);
+  }
+}
+
+/* Sidebar hidden: the page container stops capping at 1250px and takes the
+   whole width, so no empty space is left on either side. */
+@media all and (min-width: 992px) {
+  body.sidebar-collapsed #main-wrapper > .container {
+    max-width: 100%;
+  }
+}
+
+/* Sidebar hidden below xl (no right panel there): article + footer go 100%. */
+@media all and (min-width: 992px) and (max-width: 1199px) {
+  body.sidebar-collapsed #main-wrapper > .container > .row > main,
+  body.sidebar-collapsed #main-wrapper > .container > .row > #tail-wrapper {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
