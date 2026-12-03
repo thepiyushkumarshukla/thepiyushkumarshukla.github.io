@@ -49,15 +49,65 @@ layout: default
 {% if paginator.page == 1 %}
 <!-- Hero -->
 <section class="hero">
-  <p class="hero-eyebrow">Bug Bounty &middot; Security Research</p>
-  <h1 class="hero-title">Real bugs.<br><span class="grad">Real writeups.</span></h1>
-  <p class="hero-sub">Vulnerabilities I found in the wild &mdash; explained simply, with proof. No theory, no fluff.</p>
-  <div class="hero-actions">
-    <a class="hero-btn hero-btn-primary" href="#post-list">Read the writeups &darr;</a>
-    <a class="hero-btn hero-btn-ghost" href="{{ '/about/' | relative_url }}">About me</a>
+  <div class="hero-inner">
+    <p class="hero-eyebrow">
+      <span class="hero-pulse" aria-hidden="true"></span>
+      Bug Bounty &middot; Security Research
+    </p>
+    <h1 class="hero-title">Real bugs.<br><span class="grad">Real writeups.</span></h1>
+    <p class="hero-sub">Vulnerabilities I found in the wild &mdash; explained simply, with proof. No theory, no fluff.</p>
+    <div class="hero-actions">
+      <a class="hero-btn hero-btn-primary" href="#post-list">Read the writeups &darr;</a>
+      <a class="hero-btn hero-btn-ghost" href="{{ '/about/' | relative_url }}">About me</a>
+    </div>
+    <p class="hero-stats">
+      <span><strong>13</strong> writeups</span>
+      <span><strong>3</strong> CVEs</span>
+      <span><strong>&#8377;2,00,000+</strong> bounties in 2026</span>
+    </p>
   </div>
-  <p class="hero-stats"><span><strong>13</strong> writeups</span><span class="hero-dot">&middot;</span><span><strong>3</strong> CVEs</span><span class="hero-dot">&middot;</span><span><strong>&#8377;2,00,000+</strong> bounties in 2026</span></p>
+
+  <div class="hero-art" aria-hidden="true">
+    <span class="hero-ring hero-ring-a"></span>
+    <span class="hero-ring hero-ring-b"></span>
+    <span class="hero-ring hero-ring-c"></span>
+    <span class="hero-core"></span>
+    <span class="hero-chip hero-chip-a">IDOR</span>
+    <span class="hero-chip hero-chip-b">SSRF</span>
+    <span class="hero-chip hero-chip-c">CVSS 8.8</span>
+  </div>
 </section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span class="ticker-group">
+      <span class="ticker-item">Broken Access Control</span><span class="ticker-mark">&#9670;</span>
+      <span class="ticker-item">SSRF</span><span class="ticker-mark">&#9670;</span>
+      <span class="ticker-item">IDOR</span><span class="ticker-mark">&#9670;</span>
+      <span class="ticker-item">Business Logic</span><span class="ticker-mark">&#9670;</span>
+      <span class="ticker-item">XSS</span><span class="ticker-mark">&#9670;</span>
+      <span class="ticker-item">RCE</span><span class="ticker-mark">&#9670;</span>
+      <span class="ticker-item">Recon</span><span class="ticker-mark">&#9670;</span>
+      <span class="ticker-item">CPTS Certified</span><span class="ticker-mark">&#9670;</span>
+      <span class="ticker-item">Bugcrowd Hunter</span><span class="ticker-mark">&#9670;</span>
+      <span class="ticker-item">3 CVEs</span><span class="ticker-mark">&#9670;</span>
+      <span class="ticker-item">Responsible Disclosure</span><span class="ticker-mark">&#9670;</span>
+    </span>
+    <span class="ticker-group">
+      <span class="ticker-item">Broken Access Control</span><span class="ticker-mark">&#9670;</span>
+      <span class="ticker-item">SSRF</span><span class="ticker-mark">&#9670;</span>
+      <span class="ticker-item">IDOR</span><span class="ticker-mark">&#9670;</span>
+      <span class="ticker-item">Business Logic</span><span class="ticker-mark">&#9670;</span>
+      <span class="ticker-item">XSS</span><span class="ticker-mark">&#9670;</span>
+      <span class="ticker-item">RCE</span><span class="ticker-mark">&#9670;</span>
+      <span class="ticker-item">Recon</span><span class="ticker-mark">&#9670;</span>
+      <span class="ticker-item">CPTS Certified</span><span class="ticker-mark">&#9670;</span>
+      <span class="ticker-item">Bugcrowd Hunter</span><span class="ticker-mark">&#9670;</span>
+      <span class="ticker-item">3 CVEs</span><span class="ticker-mark">&#9670;</span>
+      <span class="ticker-item">Responsible Disclosure</span><span class="ticker-mark">&#9670;</span>
+    </span>
+  </div>
+</div>
 {% endif %}
 
 <div id="post-list" class="flex-grow-1 px-xl-1">
