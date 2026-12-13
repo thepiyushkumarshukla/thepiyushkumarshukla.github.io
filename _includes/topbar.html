@@ -1,5 +1,7 @@
 <!-- The Top Bar -->
 
+{% include custom-head.html %}
+
 <header id="topbar-wrapper" class="flex-shrink-0" aria-label="Top Bar">
   <div
     id="topbar"
@@ -87,6 +89,7 @@
           var collapsed = !document.body.classList.contains('sidebar-collapsed');
           apply(collapsed);
           try { localStorage.setItem(KEY, collapsed ? '1' : '0'); } catch (e) {}
+          try { window.posthog && window.posthog.capture('sidebar_toggled', { collapsed: collapsed }); } catch (e) {}
         });
       })();
     </script>
